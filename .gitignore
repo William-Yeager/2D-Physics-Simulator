@@ -1,0 +1,7 @@
+*.exe
+*.dsym
+main
+
+.vscode
+
+lib
